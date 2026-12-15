@@ -70,7 +70,8 @@ html[lang=es] [data-l=es],html[lang=en] [data-l=en]{display:revert}
 .nav-right{display:flex;align-items:center;gap:10px}
 .lang{background:transparent;border:1.5px solid var(--linea);border-radius:999px;padding:9px 13px;font:700 .8rem inherit;font-family:inherit;cursor:pointer;color:var(--tinta)}
 .nav .btn{padding:12px 18px;font-size:.95rem}
-@media(max-width:1023px){.nav-links{display:none}}
+.nav-links a,.lang{white-space:nowrap}
+@media(max-width:1180px){.nav-links{display:none}}
 @media(max-width:560px){.nav .btn-line .num{display:none}.nav .btn-amb{display:none}.logo{font-size:1.05rem}}
 
 /* Hero */
@@ -81,7 +82,7 @@ html[lang=es] [data-l=es],html[lang=en] [data-l=en]{display:revert}
 .kicker{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;background:rgba(21,23,28,.9);color:#fff;font-weight:700;font-size:.85rem;padding:8px 14px;border-radius:999px}
 .kicker .dot{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 4px rgba(61,220,132,.25);animation:pulse 1.8s infinite}
 @keyframes pulse{50%{box-shadow:0 0 0 8px rgba(61,220,132,0)}}
-.hero h1{margin:0;font-size:clamp(38px,5.4vw,76px);line-height:.98;letter-spacing:-.045em;font-weight:800;position:relative;z-index:1}
+.hero h1{margin:0;font-size:clamp(44px,6.2vw,92px);line-height:.98;letter-spacing:-.045em;font-weight:800;position:relative;z-index:1}
 .hero-sub{margin:0;font-size:clamp(16px,1.35vw,19px);max-width:30rem;font-weight:500;position:relative;z-index:1}
 .hero-cta{display:flex;flex-wrap:wrap;gap:10px;position:relative;z-index:1}
 .hero-cta .btn-amb{background:var(--tinta);color:#fff;box-shadow:none}
@@ -249,8 +250,8 @@ html[lang=es] [data-l=es],html[lang=en] [data-l=en]{display:revert}
     <div class="hero-top">
       <div class="hero-title">
         <span class="kicker"><span class="dot"></span><span data-l="es">Disponible ahora · 24/7</span><span data-l="en">Available now · 24/7</span></span>
-        <h1><span data-l="es">Grúa en Tampa. Precio confirmado antes de enviarla.</span><span data-l="en">Tow truck in Tampa. Price confirmed before we send it.</span></h1>
-        <p class="hero-sub"><span data-l="es">Despacho de grúas locales hasta 40 millas alrededor de Tampa. Se habla español.</span><span data-l="en">Local tow dispatch up to 40 miles around Tampa. English and Spanish.</span></p>
+        <h1><span data-l="es">Grúa en Tampa, ahora.</span><span data-l="en">Tow truck in Tampa, now.</span></h1>
+        <p class="hero-sub"><span data-l="es">Te confirmamos el precio antes de enviarla. Grúas locales hasta 40 millas alrededor de Tampa. Se habla español.</span><span data-l="en">We confirm the price before we send it. Local trucks up to 40 miles around Tampa. English and Spanish.</span></p>
         <div class="hero-cta">
           <a class="btn btn-amb btn-lg" data-track="call" href="tel:+18137852827"><i class="bi bi-telephone-fill"></i> <span data-l="es">Llamar</span><span data-l="en">Call</span> (813) 785-2827</a>
         </div>
